@@ -8,7 +8,7 @@ replace github.com/pikcui/Walawe/packages/policy-engine => ../../packages/policy
 
 require (
 	github.com/ethereum/go-ethereum v1.14.3
-	github.com/golang-jwt/jwt/v5 v5.3.1
+	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/jackc/pgx/v5 v5.6.0
 	github.com/pikcui/Walawe/packages/crypto v0.0.0-00010101000000-000000000000
 	github.com/pikcui/Walawe/packages/ledger v0.0.0
